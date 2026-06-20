@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn AI News"
+  short_description: "Turns fresh AI news into LinkedIn posts"
+  default_prompt: "Use $linkedin-ai-news to find recent AI news and publish the strongest LinkedIn post."
