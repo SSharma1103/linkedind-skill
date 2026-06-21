@@ -20,7 +20,7 @@ Do not use browser automation, manual LinkedIn UI steps, non-Composio posting pa
 
 ## Research workflow
 
-Step 1: Check the current date before searching. Use the runtime/system date or a deterministic local date command, and state the date used for freshness filtering in the research notes.
+Step 1: Check the current date before searching using `TAVILY_MCP_TAVILY_SEARCH` only. Search for the current date, use the date returned by Tavily for freshness filtering, and state that date in the research notes.
 
 Search for news from the last 24-48 hours relative to the checked current date. Prefer explicit date filters:
 
