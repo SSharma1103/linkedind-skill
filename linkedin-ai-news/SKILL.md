@@ -20,7 +20,9 @@ Do not use browser automation, manual LinkedIn UI steps, non-Composio posting pa
 
 ## Research workflow
 
-Search for news from the last 24-48 hours. Prefer explicit date filters:
+Step 1: Check the current date before searching. Use the runtime/system date or a deterministic local date command, and state the date used for freshness filtering in the research notes.
+
+Search for news from the last 24-48 hours relative to the checked current date. Prefer explicit date filters:
 
 - Set `start_date` to current date minus 2 days and `end_date` to current date when supported.
 - Otherwise set `time_range: "day"` and manually filter freshness from article timestamps.
